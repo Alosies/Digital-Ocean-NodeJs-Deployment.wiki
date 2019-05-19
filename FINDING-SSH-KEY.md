@@ -1,5 +1,3 @@
-# FINDING SSH KEY
-
 ### Check for SSH Key
 `ls -la ~/.ssh`
 
